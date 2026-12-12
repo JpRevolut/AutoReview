@@ -1,0 +1,4 @@
+conexao.php
+*.htpasswd
+.env
+*.bak

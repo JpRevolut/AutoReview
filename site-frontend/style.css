@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #dc3545;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+main {
+    flex: 1;
+}
+
+.carro-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.carro-card:hover {
+    transform: translateY(-5px);
+}
+
+.carro-card .card-body {
+    padding: 25px;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.nota {
+    font-size: 36px;
+    font-weight: bold;
+    color: #dc3545;
+}
+
+.nota small {
+    font-size: 16px;
+    color: #777;
+}
+
+.progress {
+    height: 8px;
+}
+
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
