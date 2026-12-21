@@ -1,5 +1,5 @@
 <?php
-require "/var/www/autoreview-config/conexao.php";
+require_once __DIR__ . '/connection.php';
 
 $sql = "SELECT carros.nome, carros.nota, marcas.nome AS marca
         FROM carros

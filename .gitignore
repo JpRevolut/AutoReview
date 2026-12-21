@@ -2,3 +2,8 @@ conexao.php
 *.htpasswd
 .env
 *.bak
+database.php
+*.pem
+*.key
+*.htpasswd
+.env

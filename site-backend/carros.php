@@ -1,6 +1,6 @@
 
 <?php
-require "/var/www/autoreview-config/conexao.php";
+require_once __DIR__ . '/connection.php';
 
 $mensagem = "";
 $edicao = null;

@@ -1,5 +1,5 @@
 <?php
-require "/var/www/autoreview-config/conexao.php";
+require_once __DIR__ . '/connection.php';
 
 $totalMarcas = $conexao->query(
     "SELECT COUNT(*) FROM marcas"
